@@ -1,0 +1,5 @@
+version,particles,hardware,steps,nominal_pair_evaluations,simulation_seconds,total_runtime_minutes
+V2.1,5000,CPU,1998,49950000000,8075.38,
+V3,10000,NVIDIA T4,1998,199800000000,12.87,
+V3.1,40000,NVIDIA T4,1998,3196800000000,179.14,
+V3.1,60000,NVIDIA T4,1998,7192800000000,403.35,38.03
