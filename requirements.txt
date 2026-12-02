@@ -1,0 +1,14 @@
+# THE GRAVITY OF NUMBERS
+# V3.1 - Arithmetic Networks
+
+# Core dependencies
+numpy
+matplotlib
+tqdm
+
+# GPU acceleration - NVIDIA CUDA 12.x
+# Uncomment the following line for CUDA 12.x:
+# cupy-cuda12x
+
+# FFmpeg is required for MP4 video rendering.
+# Install FFmpeg separately at system level.
