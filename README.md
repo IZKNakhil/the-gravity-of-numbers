@@ -85,9 +85,9 @@ interaction rules.
 The attraction coefficient between two natural numbers
 is defined by their greatest common divisor.
 
-$$
+```math
 A(i,j)=\ln(\gcd(i,j))
-$$
+```
 
 Shared prime factors contribute to arithmetic attraction.
 
@@ -96,60 +96,45 @@ Shared prime factors contribute to arithmetic attraction.
 The repulsion coefficient measures differences between
 the prime factorizations of two numbers.
 
-$$
+```math
 B(i,j)=\ln\left(\frac{ij}{\gcd(i,j)^2}\right)
-$$
+```
 
 Distinct prime numbers have no arithmetic attraction
 toward each other under this definition.
 
 ### 3. Regularized Spatial Distance
 
-$$
+```math
 r_{ij}=\sqrt{\|\mathbf{x}_j-\mathbf{x}_i\|^2+\varepsilon^2}
-$$
+```
 
 The regularization parameter prevents singularities
 at zero spatial distance.
 
 ### 4. Arithmetic Force Law
 
-$$
-\mathbf{F}_i =
-\frac{1}{N}
-\sum_{j\ne i}
-\left(
-\frac{\alpha A(i,j)}{r_{ij}}
--
-\frac{\beta B(i,j)}{r_{ij}^3}
-\right)
-(\mathbf{x}_j-\mathbf{x}_i)
-$$
+```math
+\mathbf{F}_i=\frac{1}{N}\sum_{j\ne i}\left(\frac{\alpha A(i,j)}{r_{ij}}-\frac{\beta B(i,j)}{r_{ij}^3}\right)(\mathbf{x}_j-\mathbf{x}_i)
+```
 
 ### 5. Iterative Evolution
 
 Velocity update:
 
-$$
-\mathbf{v}_i^{(t+1)}
-=
-\gamma\mathbf{v}_i^{(t)}
-+
-\Delta t\,\mathbf{F}_i^{(t)}
-$$
+```math
+\mathbf{v}_i^{(t+1)}=\gamma\mathbf{v}_i^{(t)}+\Delta t\,\mathbf{F}_i^{(t)}
+```
 
 Position update:
 
-$$
-\mathbf{x}_i^{(t+1)}
-=
-\mathbf{x}_i^{(t)}
-+
-\Delta t\,\mathbf{v}_i^{(t+1)}
-$$
+```math
+\mathbf{x}_i^{(t+1)}=\mathbf{x}_i^{(t)}+\Delta t\,\mathbf{v}_i^{(t+1)}
+```
 
 All forces are calculated before the particle positions
 are updated.
+
 
 ## Reference Experiment
 
