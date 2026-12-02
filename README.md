@@ -29,6 +29,32 @@ No scripted trajectories.
 
 Only arithmetic, space, and time.
 
+## Official Video Demonstration
+
+### THE GRAVITY OF NUMBERS — 60,000 Interacting Numbers
+
+[![Watch the official simulation on YouTube](https://img.youtube.com/vi/gzHFw_3x1HM/hqdefault.jpg)](https://www.youtube.com/shorts/gzHFw_3x1HM)
+
+**[Watch the official YouTube Short](https://www.youtube.com/shorts/gzHFw_3x1HM)**
+
+60,000 natural numbers.  
+Over 7 trillion pair evaluations.  
+One emerging mathematical universe.
+
+This video demonstrates the geometric structures emerging
+from the V3.1 arithmetic particle simulation.
+
+No predefined shapes.  
+No programmed destinations.  
+No scripted trajectories.
+
+Only arithmetic, space, and time.
+
+> We do not design the geometry.
+> We let the numbers reveal it.
+
+---
+
 ## Simulation Result
 
 ![Final geometry](results/final.png)
